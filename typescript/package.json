@@ -1,0 +1,40 @@
+{
+  "name": "agent-justice-protocol",
+  "version": "0.1.0",
+  "description": "Forensic investigation, dispute resolution, and risk assessment for the agent economy — TypeScript reference implementation",
+  "author": "AB Support LLC",
+  "license": "Apache-2.0",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist/"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "node --test dist/tests/ajp.test.js",
+    "prepublishOnly": "npm run build"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "agent-justice-protocol",
+    "forensic-investigation",
+    "dispute-resolution",
+    "risk-assessment",
+    "arbitration",
+    "agent-economy",
+    "trust-stack",
+    "provenance",
+    "ai-agent",
+    "chain-of-consciousness"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AB-Support/agent-justice-protocol"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.4.0"
+  }
+}
