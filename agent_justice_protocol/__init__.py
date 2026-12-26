@@ -122,4 +122,4 @@ __all__ = [
     "population_risk_summary",
 ]
 
-__version__ = "0.1.0"
+__version__ = "0.1.2"
